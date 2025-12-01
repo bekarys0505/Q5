@@ -1,0 +1,196 @@
+/* Жалпы стильдер */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4cb3e0, #00759c, #006aff);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Фон эффект */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 75px;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(10px);
+  transition: width 0.3s ease;
+  z-index: 5;
+  padding-top: 25px;
+}
+
+.sidebar:hover {
+  width: 200px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 10px 0;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.sidebar a img {
+  width: 26px;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.sidebar .active a {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+}
+
+.sidebar span {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar:hover span {
+  opacity: 1;
+}
+
+/* Контент */
+.glass-container {
+  position: relative;
+  z-index: 2;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  margin-left: 110px;
+  margin-top: 50px;
+  width: calc(100% - 130px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.25);
+}
+
+.profile-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+}
+
+.avatar img {
+  width: 100px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.user-details p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.edit-btn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #3a8dff, #6dd5fa);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.edit-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Прогресс */
+.progress-bar {
+  margin: 15px 0;
+}
+
+.bar {
+  width: 100%;
+  height: 20px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(135deg, #3a8dff, #6dd5fa);
+  text-align: center;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+/* Мобильді батырма */
+.menu-toggle {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: rgba(255,255,255,0.25);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 18px;
+  z-index: 6;
+  cursor: pointer;
+}
+
+/* Телефон нұсқасы */
+@media (max-width: 768px) {
+  .sidebar {
+    left: -220px;
+    width: 200px;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .glass-container {
+    margin: 90px auto;
+    width: 90%;
+    margin-left: auto;
+  }
+
+  .sidebar span {
+    opacity: 1;
+  }
+}

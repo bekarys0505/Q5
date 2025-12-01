@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QAZION — Қазақша IT білім платформасы</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner">
+    <div class="container nav-inner">
+      <a class="logo" href="#home">QAZION</a>
+
+      <button class="burger" id="burger" aria-label="Мәзір ашу" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="nav" id="nav" role="navigation" aria-label="Басты мәзір">
+        <ul class="nav-links">
+          <li><a href="#home">Басты бет</a></li>
+          <li><a href="#features">Негізгі</a></li>
+          <li><a href="#courses">Курстар</a></li>
+          <li><a href="#results">Нәтижелер</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Байланыс</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Login/LOGIN.html" class="btn btn-sm">Кіру</a>
+        <a href="Register/register.html" class="btn btn-primary btn-sm">Тіркелу</a>
+      </div>
+    </div>
+
+    <!-- mobile slide menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul>
+        <li><a href="#home" class="mobile-link">Басты бет</a></li>
+        <li><a href="#features" class="mobile-link">Негізгі</a></li>
+        <li><a href="#courses" class="mobile-link">Курстар</a></li>
+        <li><a href="#results" class="mobile-link">Нәтижелер</a></li>
+        <li><a href="#faq" class="mobile-link">FAQ</a></li>
+        <li><a href="#contact" class="mobile-link">Байланыс</a></li>
+        <li class="mobile-cta"><a href="Register/register.html" class="btn btn-primary btn-block">Тіркелу</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Қазақ тіліндегі IT білім — қарапайым әрі қолжетімді</h1>
+          <p>Практикалық веб-бағдарламалау, алгоритмдер және жобалар арқылы 10–11 сынып оқушылары мен студенттерге арналған курстар.</p>
+          <div class="hero-actions">
+            <a href="Register/register.html" class="btn btn-primary btn-large">Сабақты бастау</a>
+            <a href="#courses" class="btn btn-ghost">Курстарды көру</a>
+          </div>
+
+          <ul class="hero-features">
+            <li>✅ Қазақша контент</li>
+            <li>✅ Интерактивті тапсырмалар</li>
+            <li>✅ Электронды сертификат</li>
+          </ul>
+        </div>
+
+<div class="hero-right">
+  <div class="robot-arena">
+
+    <div class="robot-shadow"></div>
+
+    <div class="robot">
+      <div class="head"></div>
+      <div class="body"></div>
+      <div class="arm left"></div>
+      <div class="arm right"></div>
+      <div class="leg left"></div>
+      <div class="leg right"></div>
+    </div>
+
+    <div class="ball html">HTML</div>
+    <div class="ball css">CSS</div>
+    <div class="ball js">JS</div>
+
+    <canvas id="robot-bg"></canvas>
+
+  </div>
+</div>
+   </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Неліктен QAZION?</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon">📚</div>
+            <h3>Қазақша контент</h3>
+            <p>Барлық лекциялар мен тапсырмалар қазақ тілінде — түсінуге жеңіл.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🧩</div>
+            <h3>Интерактивті жаттығулар</h3>
+            <p>Практикалық тапсырмалар арқылы өзіңді тексеру және жылдам прогресс.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🎓</div>
+            <h3>Сертификат</h3>
+            <p>Курсты тәмамдағаннан кейін электронды сертификат беріледі.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">💸</div>
+            <h3>Тегін және премиум</h3>
+            <p>Негізгі контент тегін — кәсіби тректер премиум режимінде.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">Біз туралы</h2>
+        <p class="lead">QAZION — қазақ тілінде сапалы IT білім ұсынатын платформа. Біз практикалық жобалар арқылы оқушыларды және студенттерді цифрлық мамандықтарға дайындаймыз.</p>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="courses">
+      <div class="container">
+        <h2 class="section-title">Біздің курстар</h2>
+        <div class="course-grid">
+          <article class="course-card">
+            <img src="images/html-course.jpg" alt="HTML және CSS">
+            <div class="card-body">
+              <h3>HTML және CSS</h3>
+              <p>Веб интерфейс және құрылым негіздері — практикалық жобалармен.</p>
+              <div class="card-footer">
+                <a href="Courses/html-course.html" class="btn">Көру</a>
+                <span class="badge">Бастау — еркін</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="images/js-course.jpg" alt="JavaScript">
+            <div class="card-body">
+              <h3>JavaScript негіздері</h3>
+              <p>Динамика мен логика — интерактивті веб-қосымшалар жасауға үйретеді.</p>
+              <div class="card-footer">
+                <a href="Courses/js-course.html" class="btn">Көру</a>
+                <span class="badge">Тіркелу керек</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="images/python-course.jpg" alt="Python">
+            <div class="card-body">
+              <h3>Python бағдарламалау</h3>
+              <p>Алгоритмдер мен деректер талдау негіздері — бастауыштан.</p>
+              <div class="card-footer">
+                <a href="Courses/python-course.html" class="btn">Көру</a>
+                <span class="badge">Жақында</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="stats">
+      <div class="container">
+        <h2 class="section-title">QAZION нәтижелері</h2>
+        <div class="stats-grid">
+          <div class="stat"><h3>5000+</h3><p>Тіркелген оқушылар</p></div>
+          <div class="stat"><h3>20+</h3><p>IT курстар</p></div>
+          <div class="stat"><h3>30+</h3><p>Мұғалім және тренер</p></div>
+          <div class="stat"><h3>100%</h3><p>Қазақ тіліндегі контент</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">Оқушылардың пікірі</h2>
+        <div class="test-grid">
+          <blockquote class="test-card">
+            <p>“QAZION арқылы HTML курсын бітірдім — практикалық тапсырмалар нақты көмектесті.”</p>
+            <cite>— Аружан, 11 сынып</cite>
+          </blockquote>
+          <blockquote class="test-card">
+            <p>“Түсінікті және қазақша — мұғалімнің түсіндіруі өте жағымды болды.”</p>
+            <cite>— Данияр, студент</cite>
+          </blockquote>
+          <blockquote class="test-card">
+            <p>“Платформаның интерфейсі жеңіл және курстар кәсіби.”</p>
+            <cite>— Мадина</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <div class="container">
+        <h2 class="section-title">Жиі қойылатын сұрақтар</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q">Платформа тегін бе? <span class="chev">+</span></button>
+            <div class="faq-a">Иә, көптеген курстар мен материалдар тегін. Кейбір кәсіби бағыттар ақылы болуы мүмкін.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q">Сертификат беріле ме? <span class="chev">+</span></button>
+            <div class="faq-a">Әр курс аяқталған соң электронды сертификат беріледі (кейбір курстарда бағалау талаптары болуы мүмкін).</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q">Қалай тіркелуге болады? <span class="chev">+</span></button>
+            <div class="faq-a">Жоғарыдағы “Тіркелу” батырмасын басып, өз мәліметіңізді енгізіңіз. Тіркелу оңай және тез жүргізіледі.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Байланыс</h2>
+        <form id="contactForm" class="contact-form">
+          <div class="row">
+            <input type="text" name="name" placeholder="Атыңыз" required>
+            <input type="email" name="email" placeholder="Email" required>
+          </div>
+          <textarea name="message" placeholder="Хабарламаңыз..." required></textarea>
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary">Жіберу</button>
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <div class="container">
+        <h2>Бүгіннен бастап үйренуді бастаңыз</h2>
+        <p>Қазақ тіліндегі сапалы IT білім — қолыңызда. Тіркеліп, алғашқы сабақты бастаңыз.</p>
+        <a href="Register/register.html" class="btn btn-primary btn-large">Тіркелу</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2025 QAZION — Қазақша IT білім платформасы. Барлық құқықтар қорғалған.</p>
+    </div>
+  </footer>
+  <script src="r.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
